@@ -13,7 +13,7 @@
     "profil_odbiorcy": "Ogolny",
     "tone_of_voice": "Informacyjny",
     "streszczenie": "FBO 351: Dlaczego kupujesz rzeczy, których NIE potrzebujesz?",
-    "zaktualizowano": "2026-12-05 20:14:54"
+    "zaktualizowano": "2026-12-06 06:46:05"
   },
   {
     "kraj": "PL",
@@ -29,7 +29,23 @@
     "profil_odbiorcy": "Ogolny",
     "tone_of_voice": "Informacyjny",
     "streszczenie": "FBO 350: Jak kupować, żeby nie żałować? 5 sposobów, żeby nie wyrzucać pieniędzy w błoto",
-    "zaktualizowano": "2026-12-05 20:24:54"
+    "zaktualizowano": "2026-12-06 06:55:57"
+  },
+  {
+    "kraj": "DE",
+    "kategoria": "Marketing",
+    "podcast": "OMR Podcast",
+    "tytul": "Nestlé-CEO Philipp Navratil: Nahrungsmittelgigant sucht neuen Kurs (#964)",
+    "data": "Sun, 06 Dec 2026 02:00:00 +0000",
+    "guid": "71bea20c4dea0cbaaf4601d022e7abba",
+    "sponsorzy": "Brak",
+    "kody_rabatowe": "-",
+    "typ_monetyzacji": "Organiczny",
+    "brand_safety_score": 90,
+    "profil_odbiorcy": "Ogolny",
+    "tone_of_voice": "Informacyjny",
+    "streszczenie": "Nestlé-CEO Philipp Navratil: Nahrungsmittelgigant sucht neuen Kurs (#964)",
+    "zaktualizowano": "2026-12-06 07:05:55"
   },
   {
     "kraj": "DE",
@@ -45,22 +61,6 @@
     "profil_odbiorcy": "Ogolny",
     "tone_of_voice": "Informacyjny",
     "streszczenie": "Philipp Plein: KI hat mein Designteam ersetzt (#963)",
-    "zaktualizowano": "2026-12-05 20:34:48"
-  },
-  {
-    "kraj": "DE",
-    "kategoria": "Marketing",
-    "podcast": "OMR Podcast",
-    "tytul": "Ein \"Nein\" kostete Curevac den Impfstoff: Gründer Ingmar Hoerr (#962)",
-    "data": "Sun, 29 Nov 2026 02:00:00 +0000",
-    "guid": "ef2b5204e06c9356e52023cacf4d35af",
-    "sponsorzy": "Brak",
-    "kody_rabatowe": "-",
-    "typ_monetyzacji": "Organiczny",
-    "brand_safety_score": 90,
-    "profil_odbiorcy": "Ogolny",
-    "tone_of_voice": "Informacyjny",
-    "streszczenie": "Ein \"Nein\" kostete Curevac den Impfstoff: Gründer Ingmar Hoerr (#962)",
-    "zaktualizowano": "2026-12-05 20:44:44"
+    "zaktualizowano": "2026-12-06 07:15:48"
   }
 ]
