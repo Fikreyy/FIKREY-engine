@@ -3,6 +3,22 @@
     "kraj": "PL",
     "kategoria": "Finanse",
     "podcast": "Finanse Bardzo Osobiste",
+    "tytul": "FBO 352: Błędy w IKE i IKZE, które wychodzą dopiero po latach",
+    "data": "Tue, 08 Dec 2026 11:25:00 +0000",
+    "guid": "5d68aa85-12e9-4334-b687-a7c34eeac28e",
+    "sponsorzy": "Brak",
+    "kody_rabatowe": "-",
+    "typ_monetyzacji": "Organiczny",
+    "brand_safety_score": 90,
+    "profil_odbiorcy": "Ogolny",
+    "tone_of_voice": "Informacyjny",
+    "streszczenie": "FBO 352: Błędy w IKE i IKZE, które wychodzą dopiero po latach",
+    "zaktualizowano": "2026-12-08 18:03:27"
+  },
+  {
+    "kraj": "PL",
+    "kategoria": "Finanse",
+    "podcast": "Finanse Bardzo Osobiste",
     "tytul": "FBO 351: Dlaczego kupujesz rzeczy, których NIE potrzebujesz?",
     "data": "Tue, 01 Dec 2026 13:01:00 +0000",
     "guid": "092225a0-a11c-491f-a732-dbc7e19f5784",
@@ -13,23 +29,7 @@
     "profil_odbiorcy": "Ogolny",
     "tone_of_voice": "Informacyjny",
     "streszczenie": "FBO 351: Dlaczego kupujesz rzeczy, których NIE potrzebujesz?",
-    "zaktualizowano": "2026-12-08 01:45:23"
-  },
-  {
-    "kraj": "PL",
-    "kategoria": "Finanse",
-    "podcast": "Finanse Bardzo Osobiste",
-    "tytul": "FBO 350: Jak kupować, żeby nie żałować? 5 sposobów, żeby nie wyrzucać pieniędzy w błoto",
-    "data": "Mon, 23 Nov 2026 17:00:00 +0000",
-    "guid": "e3e5f5a6-fe52-431e-866c-2c08a0919c3a",
-    "sponsorzy": "Brak",
-    "kody_rabatowe": "-",
-    "typ_monetyzacji": "Organiczny",
-    "brand_safety_score": 90,
-    "profil_odbiorcy": "Ogolny",
-    "tone_of_voice": "Informacyjny",
-    "streszczenie": "FBO 350: Jak kupować, żeby nie żałować? 5 sposobów, żeby nie wyrzucać pieniędzy w błoto",
-    "zaktualizowano": "2026-12-08 01:55:21"
+    "zaktualizowano": "2026-12-08 18:13:26"
   },
   {
     "kraj": "DE",
@@ -45,7 +45,7 @@
     "profil_odbiorcy": "Ogolny",
     "tone_of_voice": "Informacyjny",
     "streszczenie": "Nestlé-CEO Philipp Navratil: Nahrungsmittelgigant sucht neuen Kurs (#964)",
-    "zaktualizowano": "2026-12-08 02:05:21"
+    "zaktualizowano": "2026-12-08 18:23:26"
   },
   {
     "kraj": "DE",
@@ -61,6 +61,6 @@
     "profil_odbiorcy": "Ogolny",
     "tone_of_voice": "Informacyjny",
     "streszczenie": "Philipp Plein: KI hat mein Designteam ersetzt (#963)",
-    "zaktualizowano": "2026-12-08 02:15:14"
+    "zaktualizowano": "2026-12-08 18:33:22"
   }
 ]
