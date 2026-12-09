@@ -13,7 +13,7 @@
     "profil_odbiorcy": "Ogolny",
     "tone_of_voice": "Informacyjny",
     "streszczenie": "FBO 352: Błędy w IKE i IKZE, które wychodzą dopiero po latach",
-    "zaktualizowano": "2026-12-08 18:03:27"
+    "zaktualizowano": "2026-12-09 03:37:23"
   },
   {
     "kraj": "PL",
@@ -29,7 +29,23 @@
     "profil_odbiorcy": "Ogolny",
     "tone_of_voice": "Informacyjny",
     "streszczenie": "FBO 351: Dlaczego kupujesz rzeczy, których NIE potrzebujesz?",
-    "zaktualizowano": "2026-12-08 18:13:26"
+    "zaktualizowano": "2026-12-09 03:47:17"
+  },
+  {
+    "kraj": "DE",
+    "kategoria": "Marketing",
+    "podcast": "OMR Podcast",
+    "tytul": "Von 3 auf 35 Mrd. bei Adidas, jetzt FC-Bayern-Boss: Herbert Hainer (#965)",
+    "data": "Wed, 09 Dec 2026 02:00:00 +0000",
+    "guid": "e8086e34afcfcaea4cb6d93b3d930496",
+    "sponsorzy": "Brak",
+    "kody_rabatowe": "-",
+    "typ_monetyzacji": "Organiczny",
+    "brand_safety_score": 90,
+    "profil_odbiorcy": "Ogolny",
+    "tone_of_voice": "Informacyjny",
+    "streszczenie": "Von 3 auf 35 Mrd. bei Adidas, jetzt FC-Bayern-Boss: Herbert Hainer (#965)",
+    "zaktualizowano": "2026-12-09 03:57:18"
   },
   {
     "kraj": "DE",
@@ -45,22 +61,6 @@
     "profil_odbiorcy": "Ogolny",
     "tone_of_voice": "Informacyjny",
     "streszczenie": "Nestlé-CEO Philipp Navratil: Nahrungsmittelgigant sucht neuen Kurs (#964)",
-    "zaktualizowano": "2026-12-08 18:23:26"
-  },
-  {
-    "kraj": "DE",
-    "kategoria": "Marketing",
-    "podcast": "OMR Podcast",
-    "tytul": "Philipp Plein: KI hat mein Designteam ersetzt (#963)",
-    "data": "Wed, 02 Dec 2026 02:00:00 +0000",
-    "guid": "2e738d32b32f873c0b1f3395c7826b12",
-    "sponsorzy": "Brak",
-    "kody_rabatowe": "-",
-    "typ_monetyzacji": "Organiczny",
-    "brand_safety_score": 90,
-    "profil_odbiorcy": "Ogolny",
-    "tone_of_voice": "Informacyjny",
-    "streszczenie": "Philipp Plein: KI hat mein Designteam ersetzt (#963)",
-    "zaktualizowano": "2026-12-08 18:33:22"
+    "zaktualizowano": "2026-12-09 04:07:12"
   }
 ]
