@@ -13,7 +13,7 @@
     "profil_odbiorcy": "Ogolny",
     "tone_of_voice": "Informacyjny",
     "streszczenie": "FBO 354: Nie kupuj mieszkania od dewelopera, zanim nie posłuchasz TEGO odcinka!",
-    "zaktualizowano": "2026-12-17 22:03:58"
+    "zaktualizowano": "2026-12-18 04:46:49"
   },
   {
     "kraj": "PL",
@@ -29,7 +29,23 @@
     "profil_odbiorcy": "Ogolny",
     "tone_of_voice": "Informacyjny",
     "streszczenie": "FBO 353: W co zainwestować 10 000 zł, a w co 100 000 zł?",
-    "zaktualizowano": "2026-12-17 22:13:54"
+    "zaktualizowano": "2026-12-18 04:56:45"
+  },
+  {
+    "kraj": "DE",
+    "kategoria": "Marketing",
+    "podcast": "OMR Podcast",
+    "tytul": "Winners & Losers: Nazi-Datenbanken, rauchende Techies und Co.",
+    "data": "Fri, 18 Dec 2026 02:00:00 +0000",
+    "guid": "652528e76c36547269e7ed6acb0cf844",
+    "sponsorzy": "Brak",
+    "kody_rabatowe": "-",
+    "typ_monetyzacji": "Organiczny",
+    "brand_safety_score": 90,
+    "profil_odbiorcy": "Ogolny",
+    "tone_of_voice": "Informacyjny",
+    "streszczenie": "Winners & Losers: Nazi-Datenbanken, rauchende Techies und Co.",
+    "zaktualizowano": "2026-12-18 05:06:46"
   },
   {
     "kraj": "DE",
@@ -45,22 +61,6 @@
     "profil_odbiorcy": "Ogolny",
     "tone_of_voice": "Informacyjny",
     "streszczenie": "Max Viessmann über den 12-Mrd.-Verkauf, FC Bayern & seine KI-Wetten",
-    "zaktualizowano": "2026-12-17 22:23:56"
-  },
-  {
-    "kraj": "DE",
-    "kategoria": "Marketing",
-    "podcast": "OMR Podcast",
-    "tytul": "Apple-CEO John Ternus, warum so passiv bei KI? (#966)",
-    "data": "Sun, 13 Dec 2026 02:00:00 +0000",
-    "guid": "9dbd006814b628a3f035a5777d0502bf",
-    "sponsorzy": "Brak",
-    "kody_rabatowe": "-",
-    "typ_monetyzacji": "Organiczny",
-    "brand_safety_score": 90,
-    "profil_odbiorcy": "Ogolny",
-    "tone_of_voice": "Informacyjny",
-    "streszczenie": "Apple-CEO John Ternus, warum so passiv bei KI? (#966)",
-    "zaktualizowano": "2026-12-17 22:33:51"
+    "zaktualizowano": "2026-12-18 05:16:43"
   }
 ]
