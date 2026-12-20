@@ -13,7 +13,7 @@
     "profil_odbiorcy": "Ogolny",
     "tone_of_voice": "Informacyjny",
     "streszczenie": "FBO 354: Nie kupuj mieszkania od dewelopera, zanim nie posłuchasz TEGO odcinka!",
-    "zaktualizowano": "2026-12-19 21:09:52"
+    "zaktualizowano": "2026-12-20 04:23:40"
   },
   {
     "kraj": "PL",
@@ -29,7 +29,23 @@
     "profil_odbiorcy": "Ogolny",
     "tone_of_voice": "Informacyjny",
     "streszczenie": "FBO 353: W co zainwestować 10 000 zł, a w co 100 000 zł?",
-    "zaktualizowano": "2026-12-19 21:19:46"
+    "zaktualizowano": "2026-12-20 04:33:36"
+  },
+  {
+    "kraj": "DE",
+    "kategoria": "Marketing",
+    "podcast": "OMR Podcast",
+    "tytul": "Wie produziert man einen Welthit, Kitschkrieg? (#968)",
+    "data": "Sun, 20 Dec 2026 02:00:00 +0000",
+    "guid": "19818b59104fa9b3901e4dd7490c1741",
+    "sponsorzy": "Brak",
+    "kody_rabatowe": "-",
+    "typ_monetyzacji": "Organiczny",
+    "brand_safety_score": 90,
+    "profil_odbiorcy": "Ogolny",
+    "tone_of_voice": "Informacyjny",
+    "streszczenie": "Wie produziert man einen Welthit, Kitschkrieg? (#968)",
+    "zaktualizowano": "2026-12-20 04:43:36"
   },
   {
     "kraj": "DE",
@@ -45,22 +61,6 @@
     "profil_odbiorcy": "Ogolny",
     "tone_of_voice": "Informacyjny",
     "streszczenie": "Winners & Losers: Nazi-Datenbanken, rauchende Techies und Co.",
-    "zaktualizowano": "2026-12-19 21:29:47"
-  },
-  {
-    "kraj": "DE",
-    "kategoria": "Marketing",
-    "podcast": "OMR Podcast",
-    "tytul": "Max Viessmann über den 12-Mrd.-Verkauf, FC Bayern & seine KI-Wetten (#967)",
-    "data": "Wed, 16 Dec 2026 02:00:00 +0000",
-    "guid": "187431d5519132fb6909ec3b0d133c8b",
-    "sponsorzy": "Brak",
-    "kody_rabatowe": "-",
-    "typ_monetyzacji": "Organiczny",
-    "brand_safety_score": 90,
-    "profil_odbiorcy": "Ogolny",
-    "tone_of_voice": "Informacyjny",
-    "streszczenie": "Max Viessmann über den 12-Mrd.-Verkauf, FC Bayern & seine KI-Wetten (#967)",
-    "zaktualizowano": "2026-12-19 21:39:46"
+    "zaktualizowano": "2026-12-20 04:53:35"
   }
 ]
