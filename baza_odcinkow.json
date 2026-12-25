@@ -13,7 +13,7 @@
     "profil_odbiorcy": "Ogolny",
     "tone_of_voice": "Informacyjny",
     "streszczenie": "FBO 355: Co roku obiecujesz sobie ogarnąć finanse? W 2027 zrób tę jedną rzecz inaczej",
-    "zaktualizowano": "2026-12-24 22:46:32"
+    "zaktualizowano": "2026-12-25 05:20:43"
   },
   {
     "kraj": "PL",
@@ -29,7 +29,23 @@
     "profil_odbiorcy": "Ogolny",
     "tone_of_voice": "Informacyjny",
     "streszczenie": "FBO 354: Nie kupuj mieszkania od dewelopera, zanim nie posłuchasz TEGO odcinka!",
-    "zaktualizowano": "2026-12-24 22:56:27"
+    "zaktualizowano": "2026-12-25 05:30:42"
+  },
+  {
+    "kraj": "DE",
+    "kategoria": "Marketing",
+    "podcast": "OMR Podcast",
+    "tytul": "Beate Uhse – Erst Pilotin für die Nazis, dann Sex-Pionierin (OMR Podcast Story)",
+    "data": "Fri, 25 Dec 2026 02:00:00 +0000",
+    "guid": "865d236393c4c6ca78c0a80f2b8dd421",
+    "sponsorzy": "Brak",
+    "kody_rabatowe": "-",
+    "typ_monetyzacji": "Organiczny",
+    "brand_safety_score": 90,
+    "profil_odbiorcy": "Ogolny",
+    "tone_of_voice": "Informacyjny",
+    "streszczenie": "Beate Uhse – Erst Pilotin für die Nazis, dann Sex-Pionierin (OMR Podcast Story)",
+    "zaktualizowano": "2026-12-25 05:40:35"
   },
   {
     "kraj": "DE",
@@ -45,22 +61,6 @@
     "profil_odbiorcy": "Ogolny",
     "tone_of_voice": "Informacyjny",
     "streszczenie": "Föhn und Zahnbürste per Lieferando? Deutschland-Chef Lennard Neubauer (#969)",
-    "zaktualizowano": "2026-12-24 23:06:27"
-  },
-  {
-    "kraj": "DE",
-    "kategoria": "Marketing",
-    "podcast": "OMR Podcast",
-    "tytul": "Wie produziert man einen Welthit, Kitschkrieg? (#968)",
-    "data": "Sun, 20 Dec 2026 02:00:00 +0000",
-    "guid": "19818b59104fa9b3901e4dd7490c1741",
-    "sponsorzy": "Brak",
-    "kody_rabatowe": "-",
-    "typ_monetyzacji": "Organiczny",
-    "brand_safety_score": 90,
-    "profil_odbiorcy": "Ogolny",
-    "tone_of_voice": "Informacyjny",
-    "streszczenie": "Wie produziert man einen Welthit, Kitschkrieg? (#968)",
-    "zaktualizowano": "2026-12-24 23:16:26"
+    "zaktualizowano": "2026-12-25 05:50:32"
   }
 ]
