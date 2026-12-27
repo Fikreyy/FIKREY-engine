@@ -13,7 +13,7 @@
     "profil_odbiorcy": "Ogolny",
     "tone_of_voice": "Informacyjny",
     "streszczenie": "FBO 355: Co roku obiecujesz sobie ogarnąć finanse? W 2027 zrób tę jedną rzecz inaczej",
-    "zaktualizowano": "2026-12-26 21:42:04"
+    "zaktualizowano": "2026-12-27 05:05:57"
   },
   {
     "kraj": "PL",
@@ -29,7 +29,23 @@
     "profil_odbiorcy": "Ogolny",
     "tone_of_voice": "Informacyjny",
     "streszczenie": "FBO 354: Nie kupuj mieszkania od dewelopera, zanim nie posłuchasz TEGO odcinka!",
-    "zaktualizowano": "2026-12-26 21:51:58"
+    "zaktualizowano": "2026-12-27 05:15:50"
+  },
+  {
+    "kraj": "DE",
+    "kategoria": "Marketing",
+    "podcast": "OMR Podcast",
+    "tytul": "Zerstört KI euer Geschäftsmodell? Personio-Gründer Hanno Renner (#970)",
+    "data": "Sun, 27 Dec 2026 02:00:00 +0000",
+    "guid": "a3a860744f199e777568144e116787a6",
+    "sponsorzy": "Brak",
+    "kody_rabatowe": "-",
+    "typ_monetyzacji": "Organiczny",
+    "brand_safety_score": 90,
+    "profil_odbiorcy": "Ogolny",
+    "tone_of_voice": "Informacyjny",
+    "streszczenie": "Zerstört KI euer Geschäftsmodell? Personio-Gründer Hanno Renner (#970)",
+    "zaktualizowano": "2026-12-27 05:25:47"
   },
   {
     "kraj": "DE",
@@ -45,22 +61,6 @@
     "profil_odbiorcy": "Ogolny",
     "tone_of_voice": "Informacyjny",
     "streszczenie": "Beate Uhse – Erst Pilotin für die Nazis, dann Sex-Pionierin (OMR Podcast Story)",
-    "zaktualizowano": "2026-12-26 22:01:57"
-  },
-  {
-    "kraj": "DE",
-    "kategoria": "Marketing",
-    "podcast": "OMR Podcast",
-    "tytul": "Föhn und Zahnbürste per Lieferando? Deutschland-Chef Lennard Neubauer (#969)",
-    "data": "Wed, 23 Dec 2026 02:00:00 +0000",
-    "guid": "448cb2e29fea6ef57ef594d6e53f07d6",
-    "sponsorzy": "Brak",
-    "kody_rabatowe": "-",
-    "typ_monetyzacji": "Organiczny",
-    "brand_safety_score": 90,
-    "profil_odbiorcy": "Ogolny",
-    "tone_of_voice": "Informacyjny",
-    "streszczenie": "Föhn und Zahnbürste per Lieferando? Deutschland-Chef Lennard Neubauer (#969)",
-    "zaktualizowano": "2026-12-26 22:11:54"
+    "zaktualizowano": "2026-12-27 05:35:46"
   }
 ]
