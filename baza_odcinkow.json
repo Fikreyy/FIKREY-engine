@@ -13,7 +13,7 @@
     "profil_odbiorcy": "Ogolny",
     "tone_of_voice": "Informacyjny",
     "streszczenie": "FBO 355: Co roku obiecujesz sobie ogarnąć finanse? W 2027 zrób tę jedną rzecz inaczej",
-    "zaktualizowano": "2026-12-29 23:25:36"
+    "zaktualizowano": "2026-12-30 05:44:56"
   },
   {
     "kraj": "PL",
@@ -29,7 +29,23 @@
     "profil_odbiorcy": "Ogolny",
     "tone_of_voice": "Informacyjny",
     "streszczenie": "FBO 354: Nie kupuj mieszkania od dewelopera, zanim nie posłuchasz TEGO odcinka!",
-    "zaktualizowano": "2026-12-29 23:35:31"
+    "zaktualizowano": "2026-12-30 05:54:50"
+  },
+  {
+    "kraj": "DE",
+    "kategoria": "Marketing",
+    "podcast": "OMR Podcast",
+    "tytul": "Milliardenumsatz mit Aufbackbrötchen: Harry-Brot-Chef Thomas Blohm (#971)",
+    "data": "Wed, 30 Dec 2026 02:00:00 +0000",
+    "guid": "cf01cde119380508ebe67ef17a1e5ff6",
+    "sponsorzy": "Brak",
+    "kody_rabatowe": "-",
+    "typ_monetyzacji": "Organiczny",
+    "brand_safety_score": 90,
+    "profil_odbiorcy": "Ogolny",
+    "tone_of_voice": "Informacyjny",
+    "streszczenie": "Milliardenumsatz mit Aufbackbrötchen: Harry-Brot-Chef Thomas Blohm (#971)",
+    "zaktualizowano": "2026-12-30 06:04:49"
   },
   {
     "kraj": "DE",
@@ -45,22 +61,6 @@
     "profil_odbiorcy": "Ogolny",
     "tone_of_voice": "Informacyjny",
     "streszczenie": "Zerstört KI euer Geschäftsmodell? Personio-Gründer Hanno Renner (#970)",
-    "zaktualizowano": "2026-12-29 23:45:28"
-  },
-  {
-    "kraj": "DE",
-    "kategoria": "Marketing",
-    "podcast": "OMR Podcast",
-    "tytul": "Beate Uhse – Erst Pilotin für die Nazis, dann Sex-Pionierin (OMR Podcast Story)",
-    "data": "Fri, 25 Dec 2026 02:00:00 +0000",
-    "guid": "865d236393c4c6ca78c0a80f2b8dd421",
-    "sponsorzy": "Brak",
-    "kody_rabatowe": "-",
-    "typ_monetyzacji": "Organiczny",
-    "brand_safety_score": 90,
-    "profil_odbiorcy": "Ogolny",
-    "tone_of_voice": "Informacyjny",
-    "streszczenie": "Beate Uhse – Erst Pilotin für die Nazis, dann Sex-Pionierin (OMR Podcast Story)",
-    "zaktualizowano": "2026-12-29 23:55:27"
+    "zaktualizowano": "2026-12-30 06:14:44"
   }
 ]
